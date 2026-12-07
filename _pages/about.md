@@ -46,7 +46,7 @@ I earned my PhD at Xidian University’s School of Telecommunications Engineerin
 
 ## 🖊️ Tutorial
 
-**`Xiucheng Wang`**, Pan, Yuhao, Cheng Nan, Yapar {\c{C}}a{\u{g}}kan, Sun Ruijin, Yin Zhisheng, Zhou Conghao, Xu Wenchao, Zhang Yuxiang, Zhang Jianhua, Cui Shuguang. Shen Xuemin.
+**`Xiucheng Wang`**, Yuhao Pan, Nan Cheng, Çağkan Yapar, Ruijin Sun, Zhisheng Yin, Conghao Zhou, Wenchao Xu, Yuxiang Zhang, Jianhua Zhang, Shuguang Cui, Xuemin Shen
 **A Tutorial on Learning-Based Radio Map Construction: Data, Paradigms, and Physics-Awareness**.
 [IEEE Communications Surveys \& Tutorials 2026](https://arxiv.org/abs/2603.17499)
 
