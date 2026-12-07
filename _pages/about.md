@@ -54,6 +54,10 @@ I earned my PhD at Xidian University’s School of Telecommunications Engineerin
 **Physics Informed Learning Methods for Radio Map Construction**.
 [IEEE ICCC Tutorial 2026](https://github.com/yikuanglancheng/yikuanglancheng.github.io/blob/main/_data/ICCC%202026%20Tutoria.pdf)
 
+**`Xiucheng Wang`**.
+**Physics Informed Learning Methods for Radio Map Construction**.
+[IEEE GlobeCom Tutorial 2026](https://github.com/yikuanglancheng/yikuanglancheng.github.io/blob/main/_data/ICCC%202026%20Tutoria.pdf)
+
 ---
 
 ## 📝 Publications
