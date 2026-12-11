@@ -48,7 +48,7 @@ I earned my PhD at Xidian University’s School of Telecommunications Engineerin
 
 **`Xiucheng Wang`**, Yuhao Pan, Nan Cheng, Çağkan Yapar, Ruijin Sun, Zhisheng Yin, Conghao Zhou, Wenchao Xu, Yuxiang Zhang, Jianhua Zhang, Shuguang Cui, Xuemin Shen.
 **A Tutorial on Learning-Based Radio Map Construction: Data, Paradigms, and Physics-Awareness**.
-[IEEE Communications Surveys \& Tutorials 2026](https://arxiv.org/abs/2603.17499)
+[IEEE Communications Surveys \& Tutorials 2026](https://ieeexplore.ieee.org/document/11839493)
 
 **`Xiucheng Wang`**.
 **Physics Informed Learning Methods for Radio Map Construction**.
