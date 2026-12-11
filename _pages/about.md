@@ -75,7 +75,7 @@ I earned my PhD at Xidian University’s School of Telecommunications Engineerin
 
 | Paper | Venue | Links | Notes |
 |:------|:------|:------|:------|
-| **`Xiucheng Wang`**, Yuhao Pan, Nan Cheng, Çağkan Yapar, Ruijin Sun, Zhisheng Yin, Conghao Zhou, Wenchao Xu, Yuxiang Zhang, Jianhua Zhang, Shuguang Cui, Xuemin Shen. **A Tutorial on Learning-Based Radio Map Construction: Data, Paradigms, and Physics-Awareness** | ![COMST](https://img.shields.io/badge/IEEE-COMST%202026-005BAC?style=flat-square) | [📄 Paper](https://ieeexplore.ieee.org/document/11839493) | ⭐ 中科院一区 · 📈 电信类期刊影响因子最高 |
+| **`Xiucheng Wang`** et al. **A Tutorial on Learning-Based Radio Map Construction: Data, Paradigms, and Physics-Awareness** | ![COMST](https://img.shields.io/badge/IEEE-COMST%202026-005BAC?style=flat-square) | [📄 Paper](https://ieeexplore.ieee.org/document/11839493) | ⭐ 中科院一区 · 📈 电信类期刊影响因子最高 |
 | Nan Cheng and **`Xiucheng Wang`**. **RMSampler: Sparse Radio Map Reconstruction with Active Sampling and Diffusion Posterior Correction** | ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-B31B1B?style=flat-square) | [📄 Paper](https://arxiv.org/abs/2610.27464) · [💻 Code](https://github.com/UNIC-Lab/RMSampler) | |
 | **`Xiucheng Wang`** et al. **Beam-Aware Radio Map Estimation With Physics-Consistent Parametric Modeling for Unknown Multiple Satellites** | ![arXiv](https://img.shields.io/badge/arXiv-2026-B31B1B?style=flat-square) | [📄 Paper](https://arxiv.org/abs/2605.07763) | |
 | **`Xiucheng Wang`** et al. **RadioDiff-v2: Generative Angular Radio Maps for Multi-Beam Selection and Localization** | ![arXiv](https://img.shields.io/badge/arXiv-2026-B31B1B?style=flat-square) | [📄 Paper](https://arxiv.org/abs/2607.08045) | |
