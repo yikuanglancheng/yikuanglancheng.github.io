@@ -58,6 +58,14 @@ I earned my PhD at Xidian University’s School of Telecommunications Engineerin
 
 ---
 
+<style>
+.page__content details { overflow-x: auto; }
+.page__content details table { min-width: 800px; }
+.page__content details table th:nth-child(2),
+.page__content details table td:nth-child(2) { min-width: 185px; }
+.page__content details table td:nth-child(2) img { max-width: none; }
+</style>
+
 ## 📝 Publications
 
 ### English
