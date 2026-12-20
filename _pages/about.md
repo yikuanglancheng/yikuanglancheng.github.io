@@ -75,7 +75,7 @@ I earned my PhD at Xidian University’s School of Telecommunications Engineerin
 
 | Paper | Venue | Links | Notes |
 |:------|:------|:------|:------|
-| Kailong Wang, **`Xiucheng Wang`**<sup>*</sup> et al. **NetAgent: Agentic Wireless Base-Station Planning with Differentiable Propagation Optimization** | ![ICLR 2027](https://img.shields.io/badge/ICLR-2027-B31B1B?style=flat-square) | [📄 Paper](https://openreview.net/forum?id=1fjahl6CpU) | <sup>*</sup> Corresponding author |
+| Kailong Wang, **`Xiucheng Wang`**<sup>*</sup> et al. **NetAgent: Agentic Wireless Base-Station Planning with Differentiable Propagation Optimization** | ![ICLR 2027](https://img.shields.io/badge/ICLR-2027-B31B1B?style=flat-square) | [📄 Paper](https://openreview.net/forum?id=1fjahl6CpU) | 🏆 CCF-A · <sup>*</sup> Corresponding author |
 | **`Xiucheng Wang`** et al. **A Tutorial on Learning-Based Radio Map Construction: Data, Paradigms, and Physics-Awareness** | ![COMST](https://img.shields.io/badge/IEEE-COMST%202026-005BAC?style=flat-square) | [📄 Paper](https://ieeexplore.ieee.org/document/11839493) | ⭐ 中科院一区 · 📈 电信类期刊影响因子最高 |
 | Nan Cheng and **`Xiucheng Wang`**<sup>*</sup>. **RMSampler: Sparse Radio Map Reconstruction with Active Sampling and Diffusion Posterior Correction** | ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-4CAF50?style=flat-square) | [📄 Paper](https://arxiv.org/abs/2610.27464) · [💻 Code](https://github.com/UNIC-Lab/RMSampler) | Submitted to IEEE TWC · <sup>*</sup> Corresponding author |
 | **`Xiucheng Wang`** et al. **Beam-Aware Radio Map Estimation With Physics-Consistent Parametric Modeling for Unknown Multiple Satellites** | ![arXiv](https://img.shields.io/badge/arXiv-2026-4CAF50?style=flat-square) | [📄 Paper](https://arxiv.org/abs/2605.07763) | |
@@ -100,7 +100,7 @@ I earned my PhD at Xidian University’s School of Telecommunications Engineerin
 
 | Paper | Venue | Links | Notes |
 |:------|:------|:------|:------|
-| **`Xiucheng Wang`** et al. **Learn for Variation: Efficient AAV Trajectory Learning through a Differentiable Wireless World Model** | ![TMC](https://img.shields.io/badge/IEEE-TMC%202026-005BAC?style=flat-square) | [📄 Paper](https://arxiv.org/abs/2603.18853) | |
+| **`Xiucheng Wang`** et al. **Learn for Variation: Efficient AAV Trajectory Learning through a Differentiable Wireless World Model** | ![TMC](https://img.shields.io/badge/IEEE-TMC%202026-005BAC?style=flat-square) | [📄 Paper](https://arxiv.org/abs/2603.18853) | ⭐ 中科院一区 · 🏆 CCF-A |
 | **`Xiucheng Wang`** et al. **Graph Neural Network-Based Multicast Routing for On-Demand Streaming Services in 6G Networks** | ![TMC](https://img.shields.io/badge/IEEE-TMC%202025-005BAC?style=flat-square) | [📄 Paper](https://ieeexplore.ieee.org/abstract/document/11260947) · [💻 Code](https://github.com/UNIC-Lab/GNN-Routing) | ⭐ 中科院一区 · 🏆 CCF-A |
 | **`Xiucheng Wang`** et al. **Joint Flying Relay Location and Routing Optimization for 6G UAV–IoT Networks: A Graph Neural Network-Based Approach** | ![RS](https://img.shields.io/badge/MDPI-Remote%20Sensing%202022-4CAF50?style=flat-square) | [📄 Paper](https://www.mdpi.com/2072-4292/14/17/4377) · [💻 Code](https://github.com/UNIC-Lab/LGNN-RGNN) | ⭐ 中科院二区 |
 
